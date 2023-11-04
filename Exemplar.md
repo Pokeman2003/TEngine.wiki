@@ -11,7 +11,8 @@ The quick rundown:
 Tables are slightly more complicated than the other tags, as they are 2 pieces, split by a colon(by default.) The first half, `*fileName.ext`, simply is a file path to a table file. This table file will have `^` tags, like below. These tags are replaced by an array value, either automatically incremented(`^` alone), or a supplied array position(`^position`.)
 ```html
 	<th>[^]</th>
-	<th>[^position]</th>```
+	<th>[^position]</th>
+```
 The second half must either be a variable or a constant, otherwise the table does not work. The supplied constant/variable must also be a 2-dimensional array. Each first dimension of the array becomes the table's input. The second dimension of the array is the supplied inputs.
 # Chaining and piping
 Chaining and piping, or just piping if you want a shorthand, refers to two different actions. Piping is to read a file and use it as input, while chaining is using a variable or constant as an input. You can very easy do it with tags by simply requesting a constant, variable, or file directly after the starting position.
